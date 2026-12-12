@@ -1,10 +1,11 @@
-# odrviewer
+# odrviewer.io
 
-[odrviewer.io](https://odrviewer.io) is an online OpenDRIVE-file (_.xodr_) viewer.
+[odrviewer.io](https://odrviewer.io) is an online OpenDRIVE-file (_.xodr_) viewer based on WebGL and C++.
 
-This repository is primarly for posting and tracking issues, as well as discussing feature requests.
-The core of the viewer is closed-source with only the public assets being hosted here.
+The viewer is proprietary. This repository is primarily for posting and tracking issues, as well as discussing features.
 
-The viewer is implemented in C++, using WebGL and is based on the open source C++ library [libOpenDRIVE](https://github.com/pageldev/libOpenDRIVE).
+OpenDRIVE file parsing is based on the open source C++ library [libOpenDRIVE](https://github.com/pageldev/libOpenDRIVE).
 
-<img width="1440" alt="odrviewer" src="https://github.com/pageldev/odrviewer/assets/42587026/5e6066c2-9fab-4fa5-8aae-ed54c0248b1c">
+<img width="1800" height="1039" alt="odrviewer.io screenshot" src="https://github.com/user-attachments/assets/ad25cf58-789e-4c23-9648-9ebee1d7708b" />
+
+<sub>© Sebastian Pagel. All rights reserved.</sub>
